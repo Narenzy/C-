@@ -2,6 +2,10 @@
 #include <string>
 #include <stdexcept>
 
+/*
+This is a muilti-line comment.
+*/
+
 char getAnswer(){
  std::cout << "Whitch operation do you want to use?(+,-,*,/): ";
  char answer;
